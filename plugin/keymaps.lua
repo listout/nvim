@@ -23,6 +23,10 @@ map('', '<right>', '<nop>')
 -- Reload configuration without restart nvim
 map('n', '<leader>r', ':so %<CR>')
 
+-- Toggle comment (NERDCommenter-style), backed by built-in gc/gcc
+map('n', '<leader>c<space>', 'gcc', { remap = true })
+map('x', '<leader>c<space>', 'gc', { remap = true })
+
 -- Change split orientation
 map('n', '<leader>tk', '<C-w>t<C-w>K') -- change vertical to horizontal
 map('n', '<leader>th', '<C-w>t<C-w>H') -- change horizontal to vertical

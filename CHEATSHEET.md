@@ -18,6 +18,7 @@ Neovim (master) and plugin defaults it relies on.
 | `,r` | n | Source the current file (`:so %`) |
 | `gc{motion}` / `gcc` | n, x | Toggle comment (built-in) |
 | `gc` | o | Comment text object, e.g. `dgc` |
+| `,c<Space>` | n, x | Toggle comment on line / selection (alias for `gcc` / `gc`) |
 | `q` | n | Close help, quickfix, man, checkhealth, fugitive, git and diff windows |
 
 Yanks go to the system clipboard locally (`unnamedplus`) and over OSC 52 in SSH sessions.
