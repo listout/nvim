@@ -4,6 +4,11 @@ return {
 		'lewis6991/gitsigns.nvim',
 		event = { 'BufReadPre', 'BufNewFile' },
 		opts = {
+			-- fall back to the bare dotfiles repo (the `config` alias) for
+			-- files under ~ that aren't in a normal repo
+			worktrees = {
+				{ toplevel = vim.env.HOME, gitdir = vim.env.HOME .. '/.dotfiles' },
+			},
 			on_attach = function(bufnr)
 				local gs = package.loaded.gitsigns
 
