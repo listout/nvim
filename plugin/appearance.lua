@@ -9,7 +9,8 @@ opt.showmatch = true      -- Highlight matching parenthesis
 opt.foldmethod = 'marker' -- Enable folding (default 'foldmarker')
 opt.splitright = true     -- Vertical split to the right
 opt.splitbelow = true     -- Horizontal split to the bottom
-opt.smartcase = true      -- Ignore lowercase for the whole pattern
+opt.ignorecase = true     -- Case-insensitive search
+opt.smartcase = true      -- ...unless the pattern contains uppercase
 opt.linebreak = true      -- Wrap on word boundary
 opt.termguicolors = true  -- Enable 24-bit RGB colors
 opt.laststatus = 2        -- Statusline in every window (3 = global)
