@@ -18,6 +18,7 @@ return {
 			"saadparwaiz1/cmp_luasnip",
 			{ "petertriho/cmp-git", dependencies = "nvim-lua/plenary.nvim" },
 			"micangl/cmp-vimtex",
+			"f3fora/cmp-spell",
 			"onsails/lspkind.nvim",
 			"L3MON4D3/LuaSnip",
 			"windwp/nvim-autopairs",
@@ -115,6 +116,18 @@ return {
 					{ name = 'git' }, -- You can specify the `cmp_git` source if you were installed it.
 				}, {
 					{ name = 'buffer' },
+					{ name = 'spell' },
+				}),
+			})
+
+			-- Prose filetypes: complete words from the buffer and the spell dictionary
+			cmp.setup.filetype({ 'mail', 'markdown' }, {
+				sources = cmp.config.sources({
+					{ name = 'nvim_lsp' },
+					{ name = 'luasnip' },
+					{ name = 'buffer' },
+					{ name = 'spell' },
+					{ name = 'path' },
 				}),
 			})
 			require("cmp_git").setup()
